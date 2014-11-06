@@ -1,0 +1,6 @@
+Variable interest based on account sum
+======================================
+
+* Varying interest rate based on balance <1000 = 1%, >1000 <5000 = 2%, >5000 = 3%
+* Handle zero and negative values
+* Handle variable rates
